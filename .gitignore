@@ -6,3 +6,8 @@ __pycache__/
 *.pid
 .ipynb_checkpoints/
 checkpoint_round1/
+
+web/node_modules/
+web/*.onnx
+.vercel/
+consistency_benchmark_draft.json
