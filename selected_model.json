@@ -1,0 +1,6 @@
+{
+  "directory": "checkpoint_round2",
+  "label": "Expanded TinyStories model - 29,200 updates",
+  "validation_loss": 1.4823,
+  "perplexity": 4.4
+}

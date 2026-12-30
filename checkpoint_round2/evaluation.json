@@ -1,0 +1,36 @@
+{
+  "baseline_steps": 14200,
+  "expanded_steps": 15000,
+  "training_stories": 99987,
+  "baseline_validation_loss": 1.817122254625666,
+  "round1_validation_loss": 1.5616976803296232,
+  "round2_validation_loss": 1.4823220857710235,
+  "round2_perplexity": 4.403158330312264,
+  "samples": [
+    {
+      "seed": 42,
+      "prompt": "A curious rabbit found a key",
+      "story": "A curious rabbit found a key in the garden. It was big and shiny, and it was really shiny. The rabbit wanted to take the key out of the box, so it decided to give it a try.\n\nThe rabbit put the key in his pocket and ran away. But when he got there, he saw someone else walking by. He was scared and he started to cry.\n\nThen, he heard someone calling him from the door. It was a little girl with a long brown beard. She said, \"What do you want?\"\n\nThe little rabbit replied, \"I'm going to get the key!\"\n\nThe girl smiled and said, \"Come on, let's go!\"\n\nSo off they went, and soon the little rabbit had the key. The rabbit was so happy! He thanked the girl for her help, and then waved goodbye. His new friend was so pleased that he had helped someone in need. Together they walked away, leaving the house smiling."
+    },
+    {
+      "seed": 43,
+      "prompt": "A curious rabbit found a key",
+      "story": "A curious rabbit found a key in the grass. He wanted to find it so he carefully opened it and saw that it was attached to a string. He took the key and tried to open it, but he couldn't. Then the rabbit heard a clicking sound. The rabbit pushed the string again and this time he lifted the string. Yum!\nThe rabbit was so excited that he started to clap his hands. He was so happy that he ran around showing everyone his new things. He showed them how to use the string, how to make a bow and arrowved a string around the string. All his friends cheered, and they all laughed. \n\nThe rabbit had lots of fun playing with the string and the string made funny shapes. His friends laughed and cheered when he saw it! Then they all agreed and went back home together."
+    },
+    {
+      "seed": 44,
+      "prompt": "Once upon a time, a little girl found a lost puppy",
+      "story": "Once upon a time, a little girl found a lost puppy. She wanted to help the puppy find his way home but she couldn't. So, she decided to make it back home.\n\nShe worked all day and worked on her puppy for a long time until finally she found its way home. When she got there, she was amazed by how happy she had been. \n\n\"You have such a brave, little puppy,\" she said with a smile.\n\nThe puppy wagged his tail and barked happily. The girl smiled back and gave the puppy a big hug before she went home with a smile on her face."
+    },
+    {
+      "seed": 45,
+      "prompt": "One rainy morning, a tiny dragon wanted to help a friend",
+      "story": "One rainy morning, a tiny dragon wanted to help a friend. He was so sad. His friends were not happy, but he wanted to cheer him up.\n\nHe called out his best friend, and said, \"I want to raise a big balloon!\"\n\nHis friend smiled and said, â€œThat sounds like fun! You can do it!â€\n\nThe dragon was so excited. He could hardly believe how high the sky had made him smile.\n\nAfter a while, the dragon decided to give him a big piece of string. He wrapped it around his wings, and pulled off. He held on tight, and his friends cheered.\n\nThe two friends were so happy. They waved their arms in joy and flew away with their big balloon."
+    },
+    {
+      "seed": 17,
+      "prompt": "Lily found a lost puppy in the park. She wanted to help the puppy find its home.",
+      "story": "Lily found a lost puppy in the park. She wanted to help the puppy find its home. She looked everywhere, but she could not find it. She asked her mom, \"Mom, what are you sad?\"\n\nHer mom said, \"I know, sweetie. But we have to be careful when I was at home.\"\n\nLily nodded and walked with her puppy. She gave it a name, a bunny, a ball, and some cookies. The puppy licked her hand and wagged his tail. Lily laughed and petted him.\n\nShe wanted to keep the puppy as a pet, but she knew she had to. She saw a man walking by with a dog. He looked lost and scared. Lily said, \"Mom. Can I help the man?\"\n\nThe man smiled and said, \"Of course you can. Come with me.\" He took out his car and drove him to the police station. He helped the man find the puppy's home. He was very kind and generous. He gave him a treat and a treat. He also bought him a treat"
+    }
+  ]
+}
